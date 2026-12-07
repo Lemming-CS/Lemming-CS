@@ -7,7 +7,7 @@ CS student building expertise in software engineering, fullstack applications, a
 Languages: Python, C, Java, JavaScript, TypeScript, Dart  
 Frontend: React, Flutter,  Next.js
 Backend: FastAPI, Flask, Firebase  
-Databases: MySQL, SQLite, Firestore  
+Databases: MySQL, SQLite, Firestore, Postgresql
 Tools: Git, Docker, Vite
 
 ---
