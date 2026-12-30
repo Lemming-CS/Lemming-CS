@@ -1,102 +1,40 @@
-# Lemming-CS
+# Zhanbolot Kydyraliev
 
-CS student building expertise in software engineering, fullstack applications, and AI.
+**Software engineer** · Kyrgyzstan · [zhanbolotkydyraliev@gmail.com](mailto:zhanbolotkydyraliev@gmail.com)
 
-## Stack
+I study computer science at the American Institute of Technology. Most of my work is on Python backends with FastAPI and PostgreSQL. I also build web and mobile apps with React and Flutter.
 
-- Languages: Python, Java, TypeScript, Dart  
-- Frontend: React, Flutter,  Next.js
-- Backend: FastAPI, Flask, Firebase, Spring Boot
-- Databases: SQLite, Firestore, Postgresql
-- Tools: Git, Docker, Vite
+## Selected projects
 
----
+### [NomadAI](https://github.com/LemmingLabs/nomad-ai)
 
-## Projects
+An AI trip planner for Kyrgyzstan. I wrote the [routing models and tests](https://github.com/LemmingLabs/nomad-ai/commit/3ee05b37746c3e2da4f8a90ecd3f65a2765beb81) for multi-stop trips. One test checks the total distance, travel time and estimated cost for Bishkek → Ala-Archa → Chunkurchak.
 
-### NomadAI (AI Travel Planning Platform)
+[Plan a trip](https://nomad-ai-client.vercel.app) · [Business panel](https://nomad-ai-pi.vercel.app)
 
-An AI-powered travel planning platform for Kyrgyzstan. Users describe their budget, travel style, duration, and interests — the platform generates a structured multi-day itinerary enriched with real places, Google Routes, curated photos, and native business sponsorships. Trips are saved to user accounts and editable through a conversational AI interface.
+### [Real Estate Marketplace](https://github.com/Lemming-CS/real-estate-marketplace)
 
-- **Tech stack:** FastAPI, PostgreSQL, React, TypeScript, Groq, Google Places API, Google Routes API, Pexels API, Alembic, Docker
-- **Features:**
-  - AI itinerary generation via Groq with structured JSON output
-  - Google Places enrichment — real locations replacing AI-generated ones
-  - Google Routes — distances, travel times, and transport cost estimates per day
-  - Pexels photo enrichment per itinerary day
-  - Conversational editing — refine any day via chat, only changed days re-enriched
-  - Guest mode with localStorage → account sync on registration
-  - Trip history with full chat context continuation
-  - Sponsored place injection — businesses appear natively inside itineraries
-  - Sponsored analytics (impressions, interactions, CTR)
-  - Role-based access (user, business, admin)
-  - Subscription plans with generation and edit limits
-  - Admin moderation for sponsored places and user management
-- **Live demo (User):** [Nomad AI Client](https://nomad-ai-client.vercel.app)
-- **Live demo (Business):** [Nomad AI Business Panel](https://nomad-ai-pi.vercel.app)
-- **Repo:** [Github Link](https://github.com/LemmingLabs/nomad-ai)
+Sellers list homes in US dollars or Kyrgyz som. I built [price filters and sorting](https://github.com/Lemming-CS/real-estate-marketplace/commit/d6dd5075b3bdf7731dbbe58047691cfc7157c17b) that compare listings in som while keeping each seller’s original price and currency.
 
---- 
+### [Lore](https://github.com/LoreFam/lore)
 
-### Real Estate Marketplace (Full-stack Mobile + Web Platform)
+Lore lets developers ask questions about a codebase. I helped design the product and implemented [backend authentication](https://github.com/LoreFam/lore/commit/022a677cbfcae44d4112611c2361c36ed26c0003), including tests that verify a token stops working after sign-out.
 
-A full-stack real estate marketplace with listings, messaging, promotions, moderation, and localization. Built with a production-style architecture including backend APIs, mobile client, and admin panel.
+## Work experience
 
-- **Tech stack:** FastAPI, MySQL, Flutter, React (Admin), Docker, Alembic
-- **Features:**
-  - Listings (rent/sale, apartments/houses)
-  - Image & video uploads with media management
-  - Favorites & view counters (deduplicated)
-  - Real-time messaging with attachments
-  - Report system with admin moderation workflow
-  - Promotions & payments (mocked)
-  - Role-based access (user, seller, admin)
-  - Localization (EN / RU)
-  - Pagination, filtering, and sorting (multi-currency)
-  
-- **Repo:** [Github Link](https://github.com/Lemming-CS/real_estate_marketplace)
+**AIT Solutions** · Software Engineer · June–August 2026
+
+I was one of three developers on **Sello**, working mostly on the backend and occasionally on the Flutter app.
+
+- I designed the auction flow so one unrealistic bid can’t block everyone else. Sellers can still accept lower offers, and bidders see the bid history without seeing each other’s names or phone numbers.
+- I compared Google Cloud costs on workdays and quiet weekends, tracing most weekend spending to AlloyDB. I also set up PostgreSQL in Docker so we could run the backend locally.
+
+## Research in progress
+
+My interest in how DLSS works in games led me to propose a [study on lightweight neural upscaling](https://github.com/991o2o9/An-Ablation-Study-of-Auxiliary-Inputs-for-Lightweight-Neural-Upscaling-in-Real-Time-Rendering) with Amin Soltobekov.
+
+How much detail can an upscaler recover from the previous frame? Is aligning that frame with motion vectors worth the extra GPU time? Our [experiment plan](https://github.com/991o2o9/An-Ablation-Study-of-Auxiliary-Inputs-for-Lightweight-Neural-Upscaling-in-Real-Time-Rendering/pull/5) compares six input combinations on Qualcomm’s QRISP dataset to measure image quality, runtime and memory use.
 
 ---
 
-### Realtime Collaborative Task Manager (Full-stack Web Application)
-
-A real-time task tracking tool for small teams. Users can create projects, invite collaborators, and manage tasks with status, priority, deadlines, and assignees. All updates sync instantly across clients using Firestore real-time listeners.
-
-- **Tech stack:** React, Zustand, Firebase (Firestore, Auth, Storage), Vite  
-- **Features:** Authentication, project collaboration, real-time task updates, protected routes, dark/light theme  
-- **Live demo:** [Visit here](https://realtime-collaborative-task-manager.vercel.app/)  
-- **Repo:** [GitHub link](https://github.com/Lemming-CS/realtime-collaborative-task-manager)
-
----
-
-### CS50 Finance (Full-stack Web Application)
-
-A web application that allows users to register, log in, buy/sell stocks, check stock prices via API, and track transaction history.
-
-- **Tech stack:** Python, Flask, SQLite, HTML/CSS/JS, Jinja templates  
-- **Live demo:** [Visit here](https://lemming-cs50-finance.onrender.com)  
-- **Repo:** [GitHub link](https://github.com/Lemming-CS/cs50-finance)
-
----
-
-## Contact
-
-<a href="mailto:zhanbolotkydyraliev@gmail.com">
-<img align="left" width="26px" src="https://cdn.simpleicons.org/gmail" />
-</a>
-
-<br/><br/>
-
----
-
-## Github Stats
-
-![](https://github-readme-stats.vercel.app/api?username=Lemming-CS&theme=great-gatsby&hide_border=true&include_all_commits=true&count_private=false)  
-![](https://nirzak-streak-stats.vercel.app/?user=Lemming-CS&theme=great-gatsby&hide_border=true)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Lemming-CS&theme=great-gatsby&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
-
-[![committers.top badge](https://user-badge.committers.top/kyrgyzstan_private/Lemming-CS.svg)](https://user-badge.committers.top/kyrgyzstan_private/Lemming-CS)
-
-![Profile Views](https://komarev.com/ghpvc/?username=Lemming-CS&style=flat&color=0e75b6)
-![](https://hit.yhype.me/github/profile?account_id=220599209)
+**Earlier projects** · [Collaborative Task Manager](https://github.com/Lemming-CS/realtime-collaborative-task-manager) ([demo](https://realtime-collaborative-task-manager.vercel.app/)) · [CS50 Finance](https://github.com/Lemming-CS/cs50-finance)
