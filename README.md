@@ -31,7 +31,7 @@ I was one of three developers on **Sello**, working mostly on the backend and oc
 
 ## Research in progress
 
-My interest in how DLSS works in games led me to propose a [study on lightweight neural upscaling](https://github.com/991o2o9/An-Ablation-Study-of-Auxiliary-Inputs-for-Lightweight-Neural-Upscaling-in-Real-Time-Rendering) with Amin Soltobekov.
+My interest in how DLSS works in games led me to propose a [study on lightweight neural upscaling](https://github.com/991o2o9/An-Ablation-Study-of-Auxiliary-Inputs-for-Lightweight-Neural-Upscaling-in-Real-Time-Rendering) with [Amin Soltobekov](https://github.com/991o2o9).
 
 How much detail can an upscaler recover from the previous frame? Is aligning that frame with motion vectors worth the extra GPU time? Our [experiment plan](https://github.com/991o2o9/An-Ablation-Study-of-Auxiliary-Inputs-for-Lightweight-Neural-Upscaling-in-Real-Time-Rendering/pull/5) compares six input combinations on Qualcomm’s QRISP dataset to measure image quality, runtime and memory use.
 
