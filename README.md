@@ -22,7 +22,7 @@ Lore lets developers ask questions about a codebase. I helped design the product
 
 ## Work experience
 
-**AIT Solutions** · Software Engineer · June–August 2026
+**AIT Solutions** · Software Engineer · June–September 2026
 
 I was one of three developers on **Sello**, working mostly on the backend and occasionally on the Flutter app.
 
